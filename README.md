@@ -14,10 +14,10 @@ A custom MIDI keypad with 6 Kalih Choc switches, an EC11 Rotary Encoder, a Bourn
 ## Features
 
 - Six Kailh Choc switches: Six low-profile mechanical keys for tactile input.
-- EC11 rotary encoder: Provides rotary input and an integrated push-button input.
+- EC11 rotary encoder: Provides rotary input for adjusting the octave. The integrated push-button is not connected in this PCB design.
 - Bourns slide potentiometer: Adds a sliding analog control for a MIDI parameter.
-- Waveshare ESP32-S3-ZERO: Handles the controller's inputs and will run the MIDI firmware.
-- Capacitive touch keys: Electronic touch pad switches for further inputs!
+- Waveshare ESP32-S3-ZERO: Handles the controller's inputs and runs the MIDI firmware.
+- Capacitive touch keys: Electronic touch pad switches for additional inputs.
 
 ## Hardware and Bill of Materials
 
@@ -25,7 +25,7 @@ A custom MIDI keypad with 6 Kalih Choc switches, an EC11 Rotary Encoder, a Bourn
 |---|---:|---|---|
 | [Kailh Choc switches](https://www.aliexpress.us/item/3256811624147176.html) | 6 | Low-profile mechanical key switches | Kailh Choc |
 | [EC11 rotary encoder](https://www.aliexpress.us/item/3256808424331150.html) | 1 | Incremental rotary encoder with integrated push-button | EC11 |
-| [Bourns slide potentiometer](https://www.digikey.com/en/products/detail/bourns-inc/PTA4543-2010CPB103/3781199) | 1 | 10 kΩ linear slide potentiometer, 45 mm travel | PTA4543-2010CPB103 |
+| [Bourns slide potentiometer](https://www.digikey.com/en/products/detail/bourns-inc/PTA1543-2015CPB103/3781165) | 1 | 10 kΩ linear slide potentiometer, 15 mm travel | PTA1543-2015CPB103 |
 | [Waveshare ESP32-S3-ZERO](https://www.waveshare.com/esp32-s3-zero.htm?sku=25517) | 1 | Main microcontroller board | ESP32-S3-ZERO |
 | [1N4148 signal diodes](https://www.digikey.com/en/products/detail/onsemi/1N4148/458603) | 6 | Switching diodes for the mechanical key inputs | 1N4148 |
 | [Custom PCB](https://jlcpcb.com/) | 1 | Custom-designed SynthPad printed circuit board, manufactured through JLCPCB | SynthPad PCB (KiCad Gerber files) |
