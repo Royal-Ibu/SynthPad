@@ -1,7 +1,0 @@
-Component,Quantity,Description,Part / model,Supplier,Price,Product URL
-Kailh Choc switches,6,Low-profile mechanical key switches,Kailh Choc,AliExpress,$5.42,https://www.aliexpress.us/item/3256811624147176.html
-EC11 rotary encoder,1,Incremental rotary encoder with integrated push-button,EC11,AliExpress,$4.60,https://www.aliexpress.com/item/1005004908084537.html?spm=a2g0o.detail.0.0.5ea14141lgmxHz&mp=1&pdp_npi=6%40dis%21USD%21USD+4.60%21USD+4.60%21%21USD+4.60%21%21%21%40210327ef17973565822737149e0d7b%2112000030980447520%21ct%21CA%218528309791%21%211%210%21
-Bourns slide potentiometer,1,"10KΩ linear slide potentiometer, 45mm travel",PTA4543-2010CPB103,DigiKey,$1.76,https://www.digikey.com/en/products/detail/bourns-inc/PTA4543-2010CPB103/3781199
-Waveshare ESP32-S3-ZERO,1,Main microcontroller board,ESP32-S3-ZERO,Waveshare,$5.80,https://www.aliexpress.com/item/1005009331821559.html?spm=a2g0o.cart.0.0.735038daT6dZfQ&mp=1&pdp_npi=6%40dis%21USD%21USD+6.80%21USD+6.80%21%21USD+6.80%21%21%21%402101c28d17973584434481475e0e88%2112000048779997626%21ct%21CA%218528309791%21%211%210%21
-1N4148 signal diodes,6,Switching diodes for the mechanical key inputs,1N4148,DigiKey,$2.73,https://www.aliexpress.com/item/1005009379098965.html?aff_fcid=6d0e52a4b0564a7f8330533bf60c43ec-1797358535702-08879-_c3HMkJQh&tt=CPS_NORMAL&aff_fsk=_c3HMkJQh&aff_platform=portals-tool&sk=_c3HMkJQh&aff_trace_key=6d0e52a4b0564a7f8330533bf60c43ec-1797358535702-08879-_c3HMkJQh&terminal_id=ca0c18d3390b4cab96cd974ff649908d&afSmartRedirect=y
-PCB,1,Main PCB board,N/A,JLCPCB,$5.30,https://jlcpcb.com/
