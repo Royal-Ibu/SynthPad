@@ -23,8 +23,8 @@ A custom MIDI keypad with 6 Kalih Choc switches, an EC11 Rotary Encoder, a Bourn
 
 | Component | Quantity | Description | Part / model |
 |---|---:|---|---|
-| [Kailh Choc switches](https://www.aliexpress.us/item/3256811624147176.html) | 6 | Low-profile mechanical key switches | Kailh Choc |
-| [EC11 rotary encoder](https://www.aliexpress.us/item/3256808424331150.html) | 1 | Incremental rotary encoder with integrated push-button | EC11 |
+| [Kailh Choc switches](https://www.aliexpress.com/item/1005012840262743.htmlspm=a2g0o.cart.0.0.3ac738daI3mbZw&mp=1&pdp_npi=6%40dis%21CAD%21CAD+7.90%21CAD+7.80%21%21CAD+6.33%21%21%21%402103128817982432056706175e0e4a%2112000059499320560%21ct%21CA%218528309791%21%211%210%21) | 6 | Low-profile mechanical key switches | Kailh Choc |
+| [EC11 rotary encoder](https://www.aliexpress.com/item/1005007644083514.html?spm=a2g0o.cart.0.0.356538da7toe49&mp=1&pdp_npi=6%40dis%21CAD%21CAD+2.81%21CAD+2.81%21%21CAD+2.81%21%21%21%4021033b3317982449849005309e107b%2112000041630839412%21ct%21CA%218528309791%21%211%210%21) | 1 | Incremental rotary encoder with integrated push-button | EC11 |
 | [Bourns slide potentiometer](https://www.digikey.com/en/products/detail/bourns-inc/PTA1543-2015CPB103/3781165) | 1 | 10 kΩ linear slide potentiometer, 15 mm travel | PTA1543-2015CPB103 |
 | [Waveshare ESP32-S3-ZERO](https://www.waveshare.com/esp32-s3-zero.htm?sku=25517) | 1 | Main microcontroller board | ESP32-S3-ZERO |
 | [1N4148 signal diodes](https://www.digikey.com/en/products/detail/onsemi/1N4148/458603) | 6 | Switching diodes for the mechanical key inputs | 1N4148 |
